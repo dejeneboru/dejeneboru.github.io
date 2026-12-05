@@ -150,6 +150,7 @@ h3 { font-size: 19px; line-height: 1.3; margin: 0 0 8px; }
 .good { background: var(--good-soft); border-color: var(--accent); }
 .good h3 { color: var(--accent); }
 .side li:first-child { font-style: italic; color: var(--muted); }
+.sub.small { font-size: 17px; margin-top: 26px; font-weight: 600; color: var(--ink); }
 
 /* Steps */
 .how { background: var(--soft); }

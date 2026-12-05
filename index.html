@@ -102,20 +102,26 @@
           <div class="side bad">
             <h3><svg aria-hidden="true"><use href="#i-x"/></svg>Today</h3>
             <ol>
-              <li>"This is your bank. Please read me the code we just sent."</li>
-              <li>The customer reads out the password, SMS code and PIN.</li>
-              <li>The caller can use them from any phone, anywhere.</li>
+              <li>"This is your bank. Your account must be linked to Fayda today or it will be blocked. I am
+                sending you a code to confirm."</li>
+              <li>The customer reads out the code, then their password and PIN.</li>
+              <li>With those, the caller can get into the account from their own phone and move the money.</li>
             </ol>
           </div>
           <div class="side good">
             <h3><svg aria-hidden="true"><use href="#i-check"/></svg>With Boundseal</h3>
             <ol>
-              <li>"This is your bank. Please read me the code we just sent."</li>
-              <li>There is no code. Approval is the customer's fingerprint on their own phone.</li>
-              <li>The caller is left with nothing to use.</li>
+              <li>"This is your bank. Your account must be linked to Fayda today or it will be blocked. I am
+                sending you a code to confirm."</li>
+              <li>There is no code to read out. Approving needs the customer's own phone and fingerprint.</li>
+              <li>To move money, the caller must get the customer to approve a screen that says
+                "Pay 80,000 ETB to" a name they don't know. That is hard to pass off as "linking to Fayda",
+                and your rules can hold it during a call, limit it, or freeze the account.</li>
             </ol>
           </div>
         </div>
+        <p class="sub small">Banks already tell customers never to share their PIN or codes. It still happened
+          658 times. Boundseal does not rely on the customer remembering the warning.</p>
       </div>
     </section>
 
@@ -136,7 +142,7 @@
           </li>
           <li>
             <svg aria-hidden="true"><use href="#i-shield"/></svg>
-            <h3>A caller gets nothing</h3>
+            <h3>A caller has no code to take</h3>
             <p>Once you switch off the old codes, there is nothing to read out. Moving the account to another
               phone needs a strong identity check, takes time, and the customer's own phone can stop it.</p>
           </li>
