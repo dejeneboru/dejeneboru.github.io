@@ -17,7 +17,7 @@ import re
 import sys
 
 # The one place to set how people reach you, for example "name@example.com".
-CONTACT = ""
+CONTACT = "dejene.boru@gmail.com"
 
 here = pathlib.Path(__file__).resolve().parent
 source = here.parent / "boundseal" / "docs" / "vision-and-value.md"
