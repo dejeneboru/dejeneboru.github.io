@@ -9,15 +9,27 @@
   <meta property="og:description" content="Replace the codes scammers talk customers out of with an approval on the customer's own phone. Early access for banks, wallets and lenders in Ethiopia.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dejeneboru.github.io/">
+  <meta name="theme-color" content="#0a3d32">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5d4b'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M12 16l3 3 5-6' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-finger" viewBox="0 0 24 24"><path d="M7 11a5 5 0 0 1 10 0v2"/><path d="M12 11v4c0 2-.8 3.6-2 5"/><path d="M9 12.5c0 3-.6 5-1.8 6.5"/><path d="M15 13.5c0 2.6-.5 4.8-1.5 6.5"/><path d="M4.5 9a8 8 0 0 1 15 0"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="6.5" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.5"/><path d="M7 7.2h.01M7 16.8h.01"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 10"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></symbol>
+  </svg>
+
   <header class="top">
     <div class="wrap bar">
-      <a class="brand" href="./">Boundseal</a>
+      <a class="brand" href="./"><svg class="logo" aria-hidden="true"><use href="#i-shield"/></svg>Boundseal</a>
       <nav aria-label="Main">
         <ul>
           <li><a href="#how">How it works</a></li>
@@ -25,111 +37,166 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <a class="nav-cta" href="#contact">Get early access</a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
-      <div class="wrap">
-        <p class="kicker">For banks, wallets and lenders in Ethiopia</p>
-        <h1>Stop phone scammers from taking over your customers' accounts.</h1>
-        <p class="lead">Scammers call your customers, pretend to be you, and talk them out of their password,
-          SMS code and PIN. Boundseal replaces those codes with an approval on the customer's own phone, so
-          there is nothing left to hand over.</p>
-        <p class="actions">
-          <a class="button primary" href="#contact">Try it with your team</a>
-          <a class="button" href="#how">See how it works</a>
-        </p>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">For banks, wallets and lenders in Ethiopia</p>
+          <h1>Stop phone scammers from taking over your customers' accounts.</h1>
+          <p class="lead">Scammers call your customers, pretend to be you, and talk them out of their
+            password, SMS code and PIN. Boundseal replaces those codes with an approval on the customer's own
+            phone, so there is nothing left to hand over.</p>
+          <p class="actions">
+            <a class="button primary" href="#contact">Try it with your team</a>
+            <a class="button ghost" href="#how">See how it works</a>
+          </p>
+          <ul class="ticks">
+            <li>Inside your existing Android app</li>
+            <li>Runs on your own servers</li>
+            <li>Your rules, your data</li>
+          </ul>
+        </div>
+
+        <figure class="phone" aria-label="Example: the customer's phone asks them to approve a payment of 5,000 birr with their fingerprint">
+          <div class="screen" aria-hidden="true">
+            <p class="app">Your bank app</p>
+            <p class="ask">Approve this payment?</p>
+            <p class="amount">5,000.00 <span>ETB</span></p>
+            <dl>
+              <div><dt>To</dt><dd>Example Shop</dd></div>
+              <div><dt>From</dt><dd>Savings •4821</dd></div>
+            </dl>
+            <div class="touch">
+              <svg><use href="#i-finger"/></svg>
+              <p>Touch the sensor to approve</p>
+            </div>
+            <p class="only">Only this phone can approve</p>
+          </div>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
+    <section class="problem">
       <div class="wrap">
-        <h2>The problem is real</h2>
-        <div class="grid three">
-          <article class="card stat">
-            <p class="figure">658</p>
-            <p>bank customers defrauded in one case of phone scams, for over 200 million birr. The Ethiopian
-              Federal Police arrested 37 people in October 2026 (Capital Ethiopia).</p>
-          </article>
-          <article class="card stat">
-            <p class="figure">3 codes</p>
-            <p>were read out by the victims to callers posing as bank support: their password, SMS code and
-              PIN.</p>
-          </article>
-          <article class="card stat">
-            <p class="figure">Any phone</p>
-            <p>can use codes once they are known. Whoever hears them can act as the customer, from
-              anywhere.</p>
-          </article>
+        <p class="eyebrow">The problem</p>
+        <h2>One phone scam. 658 victims. Over 200 million birr.</h2>
+        <p class="sub">In October 2026 the Ethiopian Federal Police arrested 37 people in one case of
+          callers posing as bank support (Capital Ethiopia).</p>
+        <div class="stats">
+          <div class="stat"><p class="figure">658</p><p>bank customers defrauded</p></div>
+          <div class="stat"><p class="figure">200M+</p><p>birr taken</p></div>
+          <div class="stat"><p class="figure">3</p><p>codes read out: password, SMS code and PIN</p></div>
         </div>
       </div>
     </section>
 
-    <section id="how">
+    <section class="compare-section">
       <div class="wrap">
-        <h2>How it works for your customer</h2>
+        <p class="eyebrow">The difference</p>
+        <h2>The same call, two endings</h2>
+        <div class="compare">
+          <div class="side bad">
+            <h3><svg aria-hidden="true"><use href="#i-x"/></svg>Today</h3>
+            <ol>
+              <li>"This is your bank. Please read me the code we just sent."</li>
+              <li>The customer reads out the password, SMS code and PIN.</li>
+              <li>The caller can use them from any phone, anywhere.</li>
+            </ol>
+          </div>
+          <div class="side good">
+            <h3><svg aria-hidden="true"><use href="#i-check"/></svg>With Boundseal</h3>
+            <ol>
+              <li>"This is your bank. Please read me the code we just sent."</li>
+              <li>There is no code. Approval is the customer's fingerprint on their own phone.</li>
+              <li>The caller is left with nothing to use.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Simple for your customer</h2>
         <ol class="steps">
-          <li><strong>They use your app as they do today.</strong> Nothing new to install: Boundseal works
-            inside your existing Android app.</li>
-          <li><strong>To pay or log in, they confirm with their fingerprint or face.</strong> They see the
-            exact amount and who it goes to, and only their own phone can approve it.</li>
-          <li><strong>A scammer on the line gets nothing.</strong> Once you switch off the old codes, there is
-            nothing to read out. Moving the
-            account to another phone needs a strong identity check, takes time, and the customer's own phone
-            can stop it.</li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-phone"/></svg>
+            <h3>They use your app as today</h3>
+            <p>Nothing new to install: Boundseal works inside your existing Android app.</p>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-finger"/></svg>
+            <h3>They approve with a fingerprint or face</h3>
+            <p>They see the exact amount and who it goes to. Only their own phone can approve it.</p>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-shield"/></svg>
+            <h3>A caller gets nothing</h3>
+            <p>Once you switch off the old codes, there is nothing to read out. Moving the account to another
+              phone needs a strong identity check, takes time, and the customer's own phone can stop it.</p>
+          </li>
         </ol>
       </div>
     </section>
 
-    <section id="get" class="band">
+    <section id="get" class="get">
       <div class="wrap">
-        <h2>What you get</h2>
-        <div class="grid two">
-          <article class="card">
+        <p class="eyebrow">What you get</p>
+        <h2>Built for how you already work</h2>
+        <div class="features">
+          <article>
+            <svg aria-hidden="true"><use href="#i-server"/></svg>
             <h3>It fits what you have</h3>
             <p>Built into your current Android app and run on your own servers, next to your systems. Your
               customers' data stays with you.</p>
           </article>
-          <article class="card">
+          <article>
+            <svg aria-hidden="true"><use href="#i-sliders"/></svg>
             <h3>You set the rules</h3>
             <p>Limits and holds for new payees and new phones, and an instant freeze when a customer reports
               a scam, changed without a new app release.</p>
           </article>
-          <article class="card">
+          <article>
+            <svg aria-hidden="true"><use href="#i-check"/></svg>
             <h3>Proof you can check</h3>
             <p>The reported scam is played against the system as 11 attacker moves, and every one is refused.
               Your team can rerun it themselves.</p>
           </article>
-          <article class="card">
+          <article>
+            <svg aria-hidden="true"><use href="#i-file"/></svg>
             <h3>A record for every approval</h3>
             <p>Every decision is kept in a signed, chained record that the service cannot edit, so changes
               can be detected. Ready for a dispute or an audit.</p>
           </article>
         </div>
-        <p class="note">For your developers: an Android library inside your app and a server on your side,
-          with a step-by-step integration guide.</p>
+        <p class="devs">For your developers: an Android library inside your app, a server on your side, and a
+          step-by-step integration guide.</p>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="wrap">
-        <h2>Try it with your team</h2>
-        <p>Boundseal is in early access. We are looking for a first bank, wallet or lender in Ethiopia to try
-          it with, starting on a test system next to yours. If that could be you, or you build apps for one,
-          get in touch.</p>
-        <p><button type="button" class="button primary reveal" data-c="bW9jLmxpYW1nQHVyb2IuZW5lamVk">Show email address</button><noscript>(Turn on JavaScript to see the address.)</noscript><script>document.querySelectorAll("button.reveal").forEach(function (b) {b.addEventListener("click", function () {var a = atob(b.dataset.c).split("").reverse().join("");var l = document.createElement("a"); l.href = "mail" + "to:" + a; l.textContent = a;b.replaceWith(l); }); });</script></p>
-        <p class="note">To be clear about where it stands: it has been tested on our own systems and an
-          Android emulator, not yet on real phones or with a provider, and it has had no independent security
-          review. It cannot stop a customer who is talked into approving a payment themselves; it can hold
-          and limit such payments.</p>
+    <section id="contact" class="cta">
+      <div class="wrap cta-box">
+        <p class="eyebrow">Early access</p>
+        <h2>Be the first to try it</h2>
+        <p>We are looking for a first bank, wallet or lender in Ethiopia to try Boundseal with, starting on a
+          test system next to yours. If that could be you, or you build apps for one, get in touch.</p>
+        <p class="contact"><button type="button" class="button primary reveal" data-c="bW9jLmxpYW1nQHVyb2IuZW5lamVk">Show email address</button><noscript>(Turn on JavaScript to see the address.)</noscript><script>document.querySelectorAll("button.reveal").forEach(function (b) {b.addEventListener("click", function () {var a = atob(b.dataset.c).split("").reverse().join("");var l = document.createElement("a"); l.href = "mail" + "to:" + a; l.textContent = a;b.replaceWith(l); }); });</script></p>
+        <p class="honest">Where it stands today: tested on our own systems and an Android emulator, not yet on
+          real phones or with a provider, and no independent security review yet. It cannot stop a customer
+          who is talked into approving a payment themselves; it can hold and limit such payments.</p>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">
-      <p>Boundseal</p>
+    <div class="wrap foot">
+      <p class="brand small"><svg class="logo" aria-hidden="true"><use href="#i-shield"/></svg>Boundseal</p>
+      <p>Account protection for banks, wallets and lenders in Ethiopia.</p>
     </div>
   </footer>
 </body>
