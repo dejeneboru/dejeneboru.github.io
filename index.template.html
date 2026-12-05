@@ -49,7 +49,7 @@
           <h1>Stop phone scammers from taking over your customers' accounts.</h1>
           <p class="lead">Scammers call your customers, pretend to be you, and talk them out of their
             password, SMS code and PIN. Boundseal replaces those codes with an approval on the customer's own
-            phone, so there is nothing left to hand over.</p>
+            phone, so there is nothing left to hand over, and it answers the tricks scammers turn to next.</p>
           <p class="actions">
             <a class="button primary" href="#contact">Try it with your team</a>
             <a class="button ghost" href="#how">See how it works</a>
@@ -94,74 +94,79 @@
       </div>
     </section>
 
-    <section class="compare-section">
+    <section class="playbook-section">
       <div class="wrap">
-        <p class="eyebrow">The difference</p>
-        <h2>The same call, two endings</h2>
-        <div class="compare">
-          <div class="side bad">
-            <h3><svg aria-hidden="true"><use href="#i-x"/></svg>Today</h3>
-            <ol>
-              <li>"This is your bank. Your account must be linked to Fayda today or it will be blocked. I am
-                sending you a code to confirm."</li>
-              <li>The customer reads out the code, then their password and PIN.</li>
-              <li>With those, the caller can get into the account from their own phone and move the money.</li>
-            </ol>
-          </div>
-          <div class="side good">
-            <h3><svg aria-hidden="true"><use href="#i-check"/></svg>With Boundseal</h3>
-            <ol>
-              <li>"This is your bank. Your account must be linked to Fayda today or it will be blocked. I am
-                sending you a code to confirm."</li>
-              <li>There is no code to read out. Approving needs the customer's own phone and fingerprint.</li>
-              <li>To move money, the caller must get the customer to approve a screen that says
-                "Pay 80,000 ETB to" a name they don't know. That is hard to pass off as "linking to Fayda",
-                and while the call is on, the payment is held for an hour.</li>
-            </ol>
-          </div>
-        </div>
+        <p class="eyebrow">How Boundseal answers</p>
+        <h2>The scammer's playbook, and the answer to each move</h2>
+        <p class="sub">Starting with the reported case, then the tricks scammers turn to when codes stop
+          working.</p>
+        <ol class="playbook">
+          <li>
+            <div class="trick">
+              <h3>Read me the code</h3>
+              <p class="quote">"Your account must be linked to Fayda today or it will be blocked. Read me the code we just sent."</p>
+            </div>
+            <div class="answer">
+              <p>There is no code to read out. Approving needs the customer's own phone and fingerprint, and a payment to a new payee during the call is held for an hour.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>Pay into a rented account</h3>
+              <p class="quote">The money goes to accounts rented or bought in other people's names.</p>
+            </div>
+            <div class="answer">
+              <p>Once one victim names the receiving account, you flag it and no other customer can pay into it.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>Share your screen so I can help</h3>
+              <p class="quote">"Install this app so our technician can fix it."</p>
+            </div>
+            <div class="answer">
+              <p>While the screen is shared, or a remote-control app runs during a call, approvals are refused.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>Approve this to finish the update</h3>
+              <p class="quote">The approval is really a login on the caller's computer.</p>
+            </div>
+            <div class="answer">
+              <p>Every login shows which device it opens on. One for another device is named on screen and refused during the call.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>Steal the phone, watch the PIN</h3>
+              
+            </div>
+            <div class="answer">
+              <p>The PIN is not enough: only the owner's fingerprint or face can approve.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>A fake window over the app</h3>
+              <p class="quote">Malware draws a harmless screen over the real one.</p>
+            </div>
+            <div class="answer">
+              <p>On Android 12 and later, other apps' windows are hidden on the approval screen, and a tap through one is refused.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>A cloned voice or a faked face</h3>
+              <p class="quote">A familiar voice on the phone; a fake face in a remote identity check.</p>
+            </div>
+            <div class="answer">
+              <p>A call your bank did not make holds payments to new payees. Moving the account to a new phone while the old one works waits three days, or needs a branch visit.</p>
+            </div>
+          </li>
+        </ol>
         <p class="sub small">Banks already tell customers never to share their PIN or codes. It still happened
           658 times. Boundseal does not rely on the customer remembering the warning.</p>
-      </div>
-    </section>
-
-    <section id="next" class="next">
-      <div class="wrap">
-        <p class="eyebrow">What scammers try next</p>
-        <h2>When codes stop working, they change tricks. Boundseal answers those too.</h2>
-        <p class="sub">Drawn from the Ethiopian case, from what banks abroad already face, and from what AI
-          makes easier.</p>
-        <div class="tricks">
-          <article>
-            <h3>"Share your screen so I can help"</h3>
-            <p>While the screen is shared, or a remote-control app is running during a call, approvals are
-              refused.</p>
-          </article>
-          <article>
-            <h3>"Approve this to finish the update"</h3>
-            <p>A login says which device it opens on. One for the caller's browser is shown as such, and
-              refused during the call.</p>
-          </article>
-          <article>
-            <h3>A stolen phone and a watched PIN</h3>
-            <p>The PIN is not enough: only the owner's fingerprint or face can approve.</p>
-          </article>
-          <article>
-            <h3>A faked face or a cloned voice</h3>
-            <p>Moving the account to a new phone while the old one still works waits three days, or needs a
-              branch visit. During a call your bank did not make, payments to new payees are held.</p>
-          </article>
-          <article>
-            <h3>The same mule account, many victims</h3>
-            <p>Once one victim names the receiving account, you flag it and no other customer can pay
-              into it.</p>
-          </article>
-          <article>
-            <h3>A fake window over your app</h3>
-            <p>On Android 12 and later, other apps' windows are hidden on the approval screen, and a tap that
-              comes through one is refused.</p>
-          </article>
-        </div>
       </div>
     </section>
 
