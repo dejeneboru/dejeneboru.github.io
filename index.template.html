@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boundseal: stop phone scammers from taking over customers' accounts</title>
-  <meta name="description" content="Android SDK and server for Ethiopian banks, wallets and lenders. A customer's money moves only when the customer approves it on their own phone.">
-  <meta property="og:title" content="Boundseal: stop phone scammers from taking over customers' accounts">
-  <meta property="og:description" content="A customer's money moves only when the customer approves it on their own phone. For banks, wallets and lenders.">
+  <title>Boundseal: stop phone scammers from taking over your customers' accounts</title>
+  <meta name="description" content="For banks, wallets and lenders in Ethiopia. Boundseal replaces the codes scammers talk customers out of with an approval on the customer's own phone.">
+  <meta property="og:title" content="Boundseal: stop phone scammers from taking over your customers' accounts">
+  <meta property="og:description" content="Replace the codes scammers talk customers out of with an approval on the customer's own phone. Early access for banks, wallets and lenders in Ethiopia.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dejeneboru.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5d4b'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M12 16l3 3 5-6' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -20,7 +20,8 @@
       <a class="brand" href="./">Boundseal</a>
       <nav aria-label="Main">
         <ul>
-          <li><a href="vision.html">Vision</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#get">What you get</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -32,50 +33,103 @@
       <div class="wrap">
         <p class="kicker">For banks, wallets and lenders in Ethiopia</p>
         <h1>Stop phone scammers from taking over your customers' accounts.</h1>
-        <p class="lead">With Boundseal, a customer's money moves only when the customer approves it on
-          their own phone, and no caller can move that approval to another phone by talking them out of
-          a code.</p>
+        <p class="lead">Scammers call your customers, pretend to be you, and talk them out of their password,
+          SMS code and PIN. Boundseal replaces those codes with an approval on the customer's own phone, so
+          there is nothing left to hand over.</p>
         <p class="actions">
-          <a class="button primary" href="vision.html">Read the vision</a>
-          <a class="button" href="#contact">Try it</a>
+          <a class="button primary" href="#contact">Try it with your team</a>
+          <a class="button" href="#how">See how it works</a>
         </p>
       </div>
     </section>
 
     <section class="band">
       <div class="wrap">
+        <h2>The problem is real</h2>
         <div class="grid three">
-          <article class="card">
-            <h3>Android SDK</h3>
-            <p>Inside the provider's app: keeps a key on the customer's phone and signs exactly what the
-              customer sees.</p>
+          <article class="card stat">
+            <p class="figure">658</p>
+            <p>bank customers defrauded in one case of phone scams, for over 200 million birr. The Ethiopian
+              Federal Police arrested 37 people in October 2026 (Capital Ethiopia).</p>
           </article>
-          <article class="card">
-            <h3>Core</h3>
-            <p>On the provider's servers: decides which phone may approve and checks every approval.</p>
+          <article class="card stat">
+            <p class="figure">3 codes</p>
+            <p>were read out by the victims to callers posing as bank support: their password, SMS code and
+              PIN.</p>
           </article>
-          <article class="card">
-            <h3>Scam-script suite</h3>
-            <p>A reported scam written as attacker moves; every move must fail against Core.</p>
+          <article class="card stat">
+            <p class="figure">Any phone</p>
+            <p>can use codes once they are known. Whoever hears them can act as the customer, from
+              anywhere.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <section id="how">
+      <div class="wrap">
+        <h2>How it works for your customer</h2>
+        <ol class="steps">
+          <li><strong>They use your app as they do today.</strong> Nothing new to install: Boundseal works
+            inside your existing Android app.</li>
+          <li><strong>To pay or log in, they confirm with their fingerprint or face.</strong> They see the
+            exact amount and who it goes to, and only their own phone can approve it.</li>
+          <li><strong>A scammer on the line gets nothing.</strong> Once you switch off the old codes, there is
+            nothing to read out. Moving the
+            account to another phone needs a strong identity check, takes time, and the customer's own phone
+            can stop it.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="get" class="band">
+      <div class="wrap">
+        <h2>What you get</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>It fits what you have</h3>
+            <p>Built into your current Android app and run on your own servers, next to your systems. Your
+              customers' data stays with you.</p>
+          </article>
+          <article class="card">
+            <h3>You set the rules</h3>
+            <p>Limits and holds for new payees and new phones, and an instant freeze when a customer reports
+              a scam, changed without a new app release.</p>
+          </article>
+          <article class="card">
+            <h3>Proof you can check</h3>
+            <p>The reported scam is played against the system as 11 attacker moves, and every one is refused.
+              Your team can rerun it themselves.</p>
+          </article>
+          <article class="card">
+            <h3>A record for every approval</h3>
+            <p>Every decision is kept in a signed, chained record that the service cannot edit, so changes
+              can be detected. Ready for a dispute or an audit.</p>
+          </article>
+        </div>
+        <p class="note">For your developers: an Android library inside your app and a server on your side,
+          with a step-by-step integration guide.</p>
+      </div>
+    </section>
+
     <section id="contact">
       <div class="wrap">
-        <h2>Want to try it?</h2>
-        <p>Boundseal is not public yet. If you run a bank, wallet or lender, or build apps for one, and
-          would like to try it, get in touch: {{CONTACT}}</p>
-        <p class="note">Early stage: not yet production-ready, no provider has used it, and it has had no
-          independent security review.</p>
+        <h2>Try it with your team</h2>
+        <p>Boundseal is in early access. We are looking for a first bank, wallet or lender in Ethiopia to try
+          it with, starting on a test system next to yours. If that could be you, or you build apps for one,
+          get in touch.</p>
+        <p>{{CONTACT}}</p>
+        <p class="note">To be clear about where it stands: it has been tested on our own systems and an
+          Android emulator, not yet on real phones or with a provider, and it has had no independent security
+          review. It cannot stop a customer who is talked into approving a payment themselves; it can hold
+          and limit such payments.</p>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <p>Boundseal · <a href="vision.html">Vision and value</a></p>
+      <p>Boundseal</p>
     </div>
   </footer>
 </body>
