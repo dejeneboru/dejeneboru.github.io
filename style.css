@@ -1,0 +1,103 @@
+/* Boundseal site. No web fonts and no scripts: it loads fast on a weak connection. */
+:root {
+  --ink: #17202a;
+  --muted: #4a5560;
+  --accent: #0b5d4b;
+  --accent-ink: #ffffff;
+  --band: #f2f6f4;
+  --line: #d5ddd9;
+  --card: #ffffff;
+  --code: #10231d;
+  --code-ink: #e3f1ec;
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e7ecea;
+    --muted: #b4bfba;
+    --accent: #5fd0b1;
+    --accent-ink: #062019;
+    --band: #16201c;
+    --line: #2c3a35;
+    --card: #111916;
+    --code: #0a1310;
+    --code-ink: #d6ece4;
+  }
+  body { background: #0d1411; }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Ethiopic", sans-serif;
+}
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 10; padding: 8px 12px; background: var(--card); }
+
+.top { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--card); z-index: 5; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+.brand { font-weight: 700; font-size: 20px; color: var(--ink); text-decoration: none; letter-spacing: 0.2px; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+
+section { padding: 56px 0; }
+.band { background: var(--band); }
+
+.hero { padding: 72px 0 64px; }
+.kicker { color: var(--accent); font-weight: 600; margin: 0 0 12px; }
+h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.15; margin: 0 0 20px; max-width: 22ch; }
+.lead { font-size: 19px; color: var(--muted); max-width: 62ch; margin: 0 0 28px; }
+h2 { font-size: 28px; line-height: 1.2; margin: 0 0 18px; }
+h3 { font-size: 19px; margin: 0 0 8px; }
+p { max-width: 72ch; }
+
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 16px; }
+.button {
+  display: inline-block; padding: 11px 20px; border-radius: var(--radius); border: 2px solid var(--accent);
+  color: var(--accent); text-decoration: none; font-weight: 600;
+}
+.button.primary { background: var(--accent); color: var(--accent-ink); }
+.note { color: var(--muted); font-size: 15px; }
+
+
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin: 8px 0 18px; }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.card p { margin: 0; color: var(--muted); }
+a.card.link { text-decoration: none; color: var(--ink); display: block; }
+a.card.link:hover { border-color: var(--accent); }
+a.card.link h3 { color: var(--accent); }
+
+pre { background: var(--code); color: var(--code-ink); padding: 16px 18px; border-radius: var(--radius); overflow-x: auto; max-width: 720px; }
+code { font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+p code { background: var(--band); padding: 1px 5px; border-radius: 4px; }
+
+footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 15px; }
+
+/* The vision page: a long document. */
+.doc { padding: 40px 0 56px; }
+.doc h1 { max-width: none; margin-bottom: 28px; }
+.doc h2 { margin: 44px 0 14px; padding-top: 20px; border-top: 1px solid var(--line); }
+.doc h3 { margin: 28px 0 10px; }
+.list { padding-left: 22px; max-width: 72ch; }
+.list li { margin: 0 0 8px; }
+.table { overflow-x: auto; margin: 14px 0 20px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { background: var(--band); }
+.contact { margin-top: 48px; padding: 24px; background: var(--band); border-radius: var(--radius); }
+.contact h2 { border-top: 0; padding-top: 0; margin-top: 0; }
