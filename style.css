@@ -208,3 +208,6 @@ footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted)
   nav a { font-size: 15px; }
   .nav-cta { margin-left: auto; padding: 7px 14px; font-size: 14.5px; }
 }
+
+/* "Working with you" sits between "What you get" and the contact box. */
+.work + .cta { padding-top: 84px; }
