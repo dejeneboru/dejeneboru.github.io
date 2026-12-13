@@ -74,7 +74,8 @@
             <p class="amount">5,000.00 <span>ETB</span></p>
             <dl>
               <div><dt>To</dt><dd>Example Shop</dd></div>
-              <div><dt>From</dt><dd>Savings •4821</dd></div>
+              <div><dt>Payee ID</dt><dd>shop-10442</dd></div>
+              <div><dt>Valid until</dt><dd>18:15 UTC</dd></div>
             </dl>
             <div class="touch">
               <svg><use href="#i-finger"/></svg>
@@ -170,7 +171,16 @@
               <p class="quote">A familiar voice on the phone; a fake face in a remote identity check.</p>
             </div>
             <div class="answer">
-              <p>A call your bank did not make holds payments to new payees. Moving the account to a new phone while the old one works waits three days, or needs a branch visit.</p>
+              <p>A call your bank did not make holds payments to new payees. Your call centre registers its own calls, so the app can tell the customer "we have no record of this call; hang up and call us on the number in the app". Moving the account to a new phone while the old one works waits three days, or needs a branch visit.</p>
+            </div>
+          </li>
+          <li>
+            <div class="trick">
+              <h3>Use the USSD code instead</h3>
+              <p class="quote">"The app is down. Dial the code and I will walk you through it."</p>
+            </div>
+            <div class="answer">
+              <p>USSD has no fingerprint prompt, so Boundseal limits and slows instead. A customer with an enrolled phone cannot add a payee, raise a limit or take a fast loan on USSD. A feature-phone customer has a daily cap, a two-hour hold on a first payment to a new payee or a digital loan, and a block after a SIM swap your telecom reports. Boundseal needs no USSD gateway or telecom link; your USSD service calls it. The starting values are not yet measured on real traffic.</p>
             </div>
           </li>
         </ol>
@@ -229,7 +239,7 @@
             <svg aria-hidden="true"><use href="#i-check"/></svg>
             <h3>Proof you can check</h3>
             <p>The reported scam, and the ways callers get customers to approve themselves, are played
-              against the system as 19 attacker moves. Each is refused, held, sent to an extra check or stopped
+              against the system as 28 scripted attacker moves (19 for the app, 9 for USSD). Each is refused, held, sent to an extra check or stopped
               from the customer's own phone, and your team can rerun them.</p>
           </article>
           <article>
@@ -280,9 +290,10 @@
           with the integration, run the scam tests against your test system, and agree the test plan and how
           to measure success with you.</p>
         <p class="contact"><button type="button" class="button primary reveal" data-c="bW9jLmxpYW1nQHVyb2IuZW5lamVk">Show email address</button><noscript>(Turn on JavaScript to see the address.)</noscript><script>document.querySelectorAll("button.reveal").forEach(function (b) {b.addEventListener("click", function () {var a = atob(b.dataset.c).split("").reverse().join("");var l = document.createElement("a"); l.href = "mail" + "to:" + a; l.textContent = a;b.replaceWith(l); }); });</script></p>
-        <p class="honest">Where it stands today: tested on our own systems, an Android emulator and one
-          physical phone, with no independent security review yet. It cannot stop a customer who is talked
-          into approving a payment themselves; it can hold and limit such payments.</p>
+        <p class="honest">Where it stands today: tested on our own systems against 28 scripted attack steps, on an
+          Android emulator and on one physical phone (a Samsung Galaxy A55), with no independent security
+          review yet. It cannot stop a customer who is talked into approving a payment themselves; it
+          warns them, holds and limits such payments, and gives them a fast freeze.</p>
       </div>
     </section>
   </main>
