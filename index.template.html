@@ -117,7 +117,7 @@
               <p class="quote">"Your account must be linked to Fayda today or it will be blocked. Read me the code we just sent."</p>
             </div>
             <div class="answer">
-              <p>Once your old codes are switched off, there is nothing to read out. Approving needs the customer's own phone and fingerprint, and during a call you did not make, a large first payment to a new payee is held for an hour.</p>
+              <p>Once your old codes are switched off, there is nothing to read out. Approving needs the customer's own phone and fingerprint, and during a call you did not make, a large first payment to a new payee is held for an hour, also in the 15 minutes after such a call ends, if your telecom or call centre tells Boundseal about the call.</p>
             </div>
           </li>
           <li>
@@ -239,8 +239,9 @@
             <svg aria-hidden="true"><use href="#i-check"/></svg>
             <h3>Proof you can check</h3>
             <p>The reported scam, and the ways callers get customers to approve themselves, are played
-              against the system as 28 scripted attacker moves (19 for the app, 9 for USSD). Each is refused, held, sent to an extra check or stopped
-              from the customer's own phone, and your team can rerun them.</p>
+              against the system as 30 scripted attacker moves (21 for the app, 9 for USSD). Each is refused, held, sent to an extra check or stopped
+              from the customer's own phone. 3 more steps are ordinary requests that must still go through, to show the rules do not
+              over-block. Your team can rerun all of them.</p>
           </article>
           <article>
             <svg aria-hidden="true"><use href="#i-file"/></svg>
@@ -290,7 +291,7 @@
           with the integration, run the scam tests against your test system, and agree the test plan and how
           to measure success with you.</p>
         <p class="contact">{{CONTACT}}</p>
-        <p class="honest">Where it stands today: tested on our own systems against 28 scripted attack steps, on an
+        <p class="honest">Where it stands today: tested on our own systems against 33 scripted steps (30 attacker moves and 3 ordinary requests), on an
           Android emulator and on one physical phone (a Samsung Galaxy A55), with no independent security
           review yet. It cannot stop a customer who is talked into approving a payment themselves; it
           warns them, holds and limits such payments, and gives them a fast freeze.</p>
