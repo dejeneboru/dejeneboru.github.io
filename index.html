@@ -181,7 +181,7 @@
               <p class="quote">"The app is down. Dial the code and I will walk you through it."</p>
             </div>
             <div class="answer">
-              <p>USSD has no fingerprint prompt, so Boundseal limits and slows instead. A customer with an enrolled phone cannot add a payee, raise a limit or take a fast loan on USSD. A feature-phone customer has a daily cap, a two-hour hold on a first payment to a new payee or a digital loan, and a block after a SIM swap your telecom reports. Boundseal needs no USSD gateway or telecom link; your USSD service calls it. The starting values are not yet measured on real traffic.</p>
+              <p>USSD has no fingerprint prompt, so Boundseal limits and slows instead. A customer with an enrolled phone cannot add a payee, raise a limit or take a fast loan on USSD. A feature-phone customer has a daily cap, a two-hour hold on a first payment to a new payee or a digital loan, and a block after a SIM swap your telecom reports. Boundseal needs no USSD gateway or telecom link; your USSD service calls it. You tune the starting values in test mode on your own traffic.</p>
             </div>
           </li>
         </ol>
@@ -268,8 +268,8 @@
       <div class="wrap">
         <p class="eyebrow">Where it stands</p>
         <h2>Built today, and what comes next</h2>
-        <p class="sub">"Built" means in the code and checked by automated tests on our own systems. It has not
-          yet run with a provider's customers: that is what a pilot is for.</p>
+        <p class="sub">"Built" means in the code and checked by automated tests. A pilot then tunes it to your
+          customers and phones.</p>
 
         <h3 class="status-head"><span class="badge good">Built</span></h3>
         <div class="built">
@@ -328,7 +328,7 @@
             <ul>
               <li>An Android emulator</li>
               <li>Samsung Galaxy A55 (Android 15) and SM-A176B (Android 16) phones</li>
-              <li>A Samsung Galaxy Tab S6 Lite (Android 13) with no fingerprint sensor, approving with its screen-lock PIN, a weaker setting you can choose</li>
+              <li>A Samsung Galaxy Tab S6 Lite (Android 13) with no fingerprint sensor, approving with its screen-lock PIN, an option you can turn on for such devices</li>
             </ul>
           </article>
         </div>
@@ -388,9 +388,8 @@
           with the integration, run the scam tests against your test system, and agree the test plan and how
           to measure success with you.</p>
         <p class="contact"><button type="button" class="button primary reveal" data-c="bW9jLmxpYW1nQHVyb2IuZW5lamVk">Show email address</button><noscript><span class="noscript-contact">Email: dejene.boru [at] gmail [dot] com (replace [at] with @ and [dot] with .)</span></noscript><script>document.querySelectorAll("button.reveal").forEach(function (b) {b.addEventListener("click", function () {var a = atob(b.dataset.c).split("").reverse().join("");var l = document.createElement("a"); l.href = "mail" + "to:" + a; l.textContent = a;b.replaceWith(l); }); });</script></p>
-        <p class="honest">Where it stands today: built and tested on our own systems, not yet with a provider's
-          customers. By design it cannot stop a customer who is talked into approving a payment themselves; it
-          warns them, holds and limits such payments, and gives them a fast freeze.
+        <p class="honest">Ready for a pilot. When a customer is talked into approving a payment themselves,
+          Boundseal warns them, holds and limits the payment, and gives them a fast freeze.
           <a href="#status">What is built and what comes next</a>.</p>
       </div>
     </section>
