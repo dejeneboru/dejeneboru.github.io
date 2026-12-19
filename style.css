@@ -189,12 +189,39 @@ footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted)
 .brand.small { color: var(--ink); font-size: 17px; }
 .brand.small .logo { width: 28px; height: 28px; padding: 5px; border-radius: 8px; box-shadow: none; }
 
+/* Status: what is built, what comes next, what is not shown yet */
+.status { background: var(--soft); }
+.how.work { background: var(--bg); }
+.status h4 { font-size: 17px; margin: 0 0 10px; }
+.status ul { list-style: none; margin: 0; padding: 0; }
+.status li { position: relative; padding-left: 26px; margin-bottom: 8px; color: var(--muted); font-size: 16px; line-height: 1.5; }
+.status li::before { position: absolute; left: 0; top: 0; font-weight: 800; }
+.status-head { display: flex; align-items: center; gap: 10px; font-size: 19px; margin: 34px 0 16px; }
+.badge { display: inline-block; padding: 3px 12px; border-radius: 999px; font-size: 14px; font-weight: 750; letter-spacing: .4px; }
+.badge.good { background: var(--accent); color: #fff; }
+.badge.next { background: var(--gold); color: var(--deeper); }
+.badge.limit { background: var(--bad-soft); color: var(--bad); border: 1px solid var(--bad); }
+.built { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.built article { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: var(--radius); padding: 22px 22px 14px; }
+.built li::before { content: "\2713"; color: var(--accent); }
+.status-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+.status-pair article { border-radius: var(--radius); padding: 4px 24px 18px; border: 1px solid var(--line); }
+.status-pair .status-head { margin-top: 20px; }
+.next { background: var(--card); border-top: 4px solid var(--gold) !important; }
+.next li::before { content: "\2192"; color: var(--gold); }
+.next .pre { margin: 14px 0 0; font-size: 15.5px; font-weight: 600; color: var(--ink); }
+.limits { background: var(--bad-soft); border-top: 4px solid var(--bad) !important; }
+.limits li::before { content: "!"; color: var(--bad); left: 6px; }
+.cta-box .honest a { color: #fff; }
+
 /* Smaller screens */
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
   .stats, .steps { grid-template-columns: 1fr; }
+  .built { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 720px) {
+  .built, .status-pair { grid-template-columns: 1fr; }
   section { padding: 60px 0; }
   .hero { padding: 48px 0 64px; }
   .features, .playbook li { grid-template-columns: 1fr; }
