@@ -153,7 +153,7 @@
               <p class="quote">Someone watched the customer unlock the phone, then took it.</p>
             </div>
             <div class="answer">
-              <p>The PIN is not enough: only the owner's fingerprint or face can approve.</p>
+              <p>The PIN is not enough: only the owner's fingerprint can approve (or face unlock, on phones where Android rates it as secure as a fingerprint).</p>
             </div>
           </li>
           <li>
@@ -203,7 +203,7 @@
           </li>
           <li>
             <svg aria-hidden="true"><use href="#i-finger"/></svg>
-            <h3>They approve with a fingerprint or face</h3>
+            <h3>They approve with a fingerprint</h3>
             <p>They see the exact amount and who it goes to. Only their own phone can approve it.</p>
           </li>
           <li>
@@ -239,15 +239,16 @@
             <svg aria-hidden="true"><use href="#i-check"/></svg>
             <h3>Proof you can check</h3>
             <p>The reported scam, and the ways callers get customers to approve themselves, are played
-              against the system as 30 scripted attacker moves (21 for the app, 9 for USSD). Each is refused, held, sent to an extra check or stopped
-              from the customer's own phone. 3 more steps are ordinary requests that must still go through, to show the rules do not
+              against the system as 36 scripted attacker moves (27 for the app, 9 for USSD). Each is refused, held, sent to an extra check or stopped
+              from the customer's own phone. 5 more steps are ordinary requests that must still go through, to show the rules do not
               over-block. Your team can rerun all of them.</p>
           </article>
           <article>
             <svg aria-hidden="true"><use href="#i-file"/></svg>
             <h3>A record for every approval</h3>
             <p>Every decision is kept in a signed, chained record that the service cannot edit, so changes
-              can be detected. Ready for a dispute or an audit.</p>
+              can be detected. For a reported scam you get one signed file of that customer's records, which
+              also shows if one is missing. Ready for a dispute or an audit.</p>
           </article>
         </div>
         <p class="devs">For your developers: an Android library inside your app, a server on your side, and a
@@ -291,9 +292,10 @@
           with the integration, run the scam tests against your test system, and agree the test plan and how
           to measure success with you.</p>
         <p class="contact"><button type="button" class="button primary reveal" data-c="bW9jLmxpYW1nQHVyb2IuZW5lamVk">Show email address</button><noscript><span class="noscript-contact">Email: dejene.boru [at] gmail [dot] com (replace [at] with @ and [dot] with .)</span></noscript><script>document.querySelectorAll("button.reveal").forEach(function (b) {b.addEventListener("click", function () {var a = atob(b.dataset.c).split("").reverse().join("");var l = document.createElement("a"); l.href = "mail" + "to:" + a; l.textContent = a;b.replaceWith(l); }); });</script></p>
-        <p class="honest">Where it stands today: tested on our own systems against 33 scripted steps (30 attacker moves and 3 ordinary requests), on an
-          Android emulator and on one physical phone (a Samsung Galaxy A55), with no independent security
-          review yet. It cannot stop a customer who is talked into approving a payment themselves; it
+        <p class="honest">Where it stands today: tested on our own systems against 41 scripted steps (36 attacker moves and 5 ordinary requests), on an
+          Android emulator, on two physical phones (Samsung Galaxy A55 and SM-A176B), and on a Samsung tablet
+          without a fingerprint sensor, where it approves with the screen-lock PIN, a weaker setting you can
+          choose. There is no independent security review yet. It cannot stop a customer who is talked into approving a payment themselves; it
           warns them, holds and limits such payments, and gives them a fast freeze.</p>
       </div>
     </section>
