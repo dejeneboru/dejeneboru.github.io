@@ -216,6 +216,16 @@ footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted)
 .next { background: var(--card); border-top: 4px solid var(--gold) !important; }
 .next li::before { content: "\2192"; color: var(--gold); }
 .built article.tested { background: transparent; border-style: dashed; border-top: 4px solid var(--muted); }
+.built svg { width: 40px; height: 40px; padding: 9px; border-radius: 10px; background: var(--good-soft); color: var(--accent); margin-bottom: 10px; }
+.built .tested svg { background: var(--line); color: var(--muted); }
+
+/* "How it works" as a dark band in the middle of the page */
+#how { color: #fff; background: radial-gradient(800px 400px at 10% 0%, rgba(18, 163, 127, .28), transparent 60%), linear-gradient(160deg, var(--deep), var(--deeper)); }
+#how .eyebrow { color: var(--gold); }
+#how .steps li { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); box-shadow: none; }
+#how .steps li::before { color: rgba(255, 255, 255, .14); }
+#how .steps svg { background: rgba(242, 184, 75, .16); color: var(--gold); }
+#how .steps p { color: #cfe5dc; }
 .built .tested li::before { content: "\2022"; color: var(--muted); left: 6px; }
 .cta-box .honest a { color: #fff; }
 
