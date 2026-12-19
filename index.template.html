@@ -252,73 +252,83 @@
               also shows if one is missing. Ready for a dispute or an audit.</p>
           </article>
         </div>
-        <p class="devs">For your developers: an Android library inside your app, a server on your side, and a
-          step-by-step integration guide.</p>
+        <div class="devbox">
+          <h3>For your developers</h3>
+          <ul>
+            <li><strong>Android SDK</strong> for your app: Android 9 and later, no third-party libraries</li>
+            <li><strong>Core</strong> for your servers: one Go service with PostgreSQL and a documented HTTP API (OpenAPI)</li>
+            <li><strong>Try it in a minute:</strong> one command starts Core and plays the scam steps against it</li>
+            <li><strong>A step-by-step integration guide</strong>, and a container setup for your test system</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section id="status" class="status">
       <div class="wrap">
         <p class="eyebrow">Where it stands</p>
-        <h2>What is built today, and what comes next</h2>
-        <p class="sub">Everything under "Built" is in the code and checked by automated tests. None of it has
-          run with a provider's customers yet: that is what a pilot is for.</p>
+        <h2>Built today, and what comes next</h2>
+        <p class="sub">"Built" means in the code and checked by automated tests on our own systems. It has not
+          yet run with a provider's customers: that is what a pilot is for.</p>
 
-        <h3 class="status-head built-head"><span class="badge good">Built</span> and tested on our own systems</h3>
+        <h3 class="status-head"><span class="badge good">Built</span></h3>
         <div class="built">
           <article>
             <h4>Approving payments and logins</h4>
             <ul>
-              <li>The customer approves on their own phone, with a fingerprint; the approval is tied to the exact amount and payee and expires after 5 minutes</li>
-              <li>Login approvals that say which device the login opens on</li>
-              <li>The approval key is made in the phone's secure hardware, and Boundseal checks that it comes from a genuine, unmodified phone</li>
-              <li>The approval screen cannot be captured, other apps' windows over it are hidden (Android 12 and later), and a tap through another window is refused</li>
-              <li>Your name-check result for the payee is shown on the phone and signed with the approval</li>
+              <li>Approved on the customer's own phone, with a fingerprint</li>
+              <li>Tied to the exact amount and payee; expires in 5 minutes</li>
+              <li>Logins name the device they open on</li>
+              <li>The key lives in the phone's secure hardware, and the phone is checked to be genuine and unmodified</li>
+              <li>The approval screen is protected from screenshots and fake windows</li>
+              <li>Your payee name check is shown and signed</li>
             </ul>
           </article>
           <article>
             <h4>New and replaced phones</h4>
             <ul>
-              <li>Moving to a new phone needs an identity check (never an SMS code alone), waits a day, and can be stopped from the old phone</li>
-              <li>Lower limits for three days on a new phone</li>
-              <li>A branch or agent check for customers who cannot do it remotely</li>
-              <li>Adding a phone during a call, or while the screen is shared or controlled, is refused or held</li>
+              <li>An identity check (never an SMS code alone) and a one-day wait</li>
+              <li>The old phone can stop the move</li>
+              <li>Lower limits for three days</li>
+              <li>A branch or agent check as a fallback</li>
+              <li>Refused or held during a call or screen sharing</li>
             </ul>
           </article>
           <article>
-            <h4>Rules, warnings and signals</h4>
+            <h4>Rules and warnings</h4>
             <ul>
-              <li>33 ready-made rules for Ethiopia (26 for the app, 7 for USSD) that you can first run in test mode</li>
-              <li>The phone reports a call, a shared screen, a remote-control app or an overlay, and signs that report with the approval</li>
-              <li>A warning in the fingerprint prompt for nine kinds of scam, in English</li>
-              <li>"Is my bank calling me?": your call centre registers its calls and the app can tell the customer</li>
-              <li>An extra check approved from the customer's second phone</li>
-              <li>USSD and feature phones: caps, holds and blocks; your USSD service calls Boundseal, with no telecom link needed</li>
+              <li>33 ready-made rules for Ethiopia, tried first in test mode</li>
+              <li>The phone reports calls, screen sharing and remote-control apps, and signs the report</li>
+              <li>Scam warnings in the fingerprint prompt (nine kinds, in English)</li>
+              <li>"Is my bank calling me?" check</li>
+              <li>An extra check from the customer's second phone</li>
+              <li>USSD and feature phones: caps, holds and blocks</li>
             </ul>
           </article>
           <article>
             <h4>Reporting and evidence</h4>
             <ul>
-              <li>An instant freeze when a customer reports a scam, and flags on receiving accounts</li>
-              <li>A signed, chained record of every decision, with no customer names in it</li>
-              <li>One signed file of a customer's records for a scam case, checkable offline</li>
-              <li>Old records deleted on schedule without breaking the chain</li>
+              <li>Instant freeze, and flags on receiving accounts</li>
+              <li>A tamper-evident record of every decision, with no customer names</li>
+              <li>One signed file per scam case, checkable offline</li>
+              <li>Old records deleted on schedule, with the record still checkable</li>
             </ul>
           </article>
           <article>
-            <h4>Testing and running it</h4>
+            <h4>Testing and operations</h4>
             <ul>
-              <li>41 scripted scam steps your team can rerun, and a check of your own old login routes</li>
-              <li>A quick start, a container setup, a phone check and a load test</li>
-              <li>Encrypted connections, access roles that expire, rate limits, metrics, and a tested backup and restore</li>
+              <li>41 scripted scam steps your team can rerun</li>
+              <li>A check of your old login routes</li>
+              <li>Quick start, containers, phone check, load test</li>
+              <li>Encrypted connections, expiring access roles, rate limits, metrics, tested backups</li>
             </ul>
           </article>
-          <article>
+          <article class="tested">
             <h4>Tested on</h4>
             <ul>
               <li>An Android emulator</li>
-              <li>Two Samsung phones, a Galaxy A55 (Android 15) and an SM-A176B (Android 16)</li>
-              <li>A Samsung Galaxy Tab S6 Lite (Android 13) without a fingerprint sensor, approving with its screen-lock PIN, a weaker setting you can choose</li>
+              <li>Samsung Galaxy A55 (Android 15) and SM-A176B (Android 16) phones</li>
+              <li>A Samsung Galaxy Tab S6 Lite (Android 13) with no fingerprint sensor, approving with its screen-lock PIN, a weaker setting you can choose</li>
             </ul>
           </article>
         </div>
@@ -327,25 +337,26 @@
           <article class="next">
             <h3 class="status-head"><span class="badge next">Next</span></h3>
             <ul>
-              <li>Warnings in Amharic, Afaan Oromoo and other languages, with audio, written with native speakers</li>
-              <li>A signed message inbox in the app for sensitive requests</li>
-              <li>A trusted second person who can co-approve</li>
-              <li>A connector to your own key vault for the record's signing key</li>
-              <li>Running the scam steps against your current app, with no code change</li>
+              <li>Warnings in Amharic, Afaan Oromoo and more, with audio</li>
+              <li>A signed in-app inbox for sensitive requests</li>
+              <li>A trusted person who can co-approve</li>
+              <li>Your own key vault for the record's signing key</li>
+              <li>Scam tests against your current app</li>
               <li>A second country</li>
-              <li>When a provider asks: iOS, Play Integrity results, and an approval screen drawn by the phone's hardware</li>
+              <li>On request: iOS, Play Integrity, and an approval screen drawn by the phone's hardware</li>
             </ul>
-            <p class="pre">Before going live with a provider: an independent security review, more phones (including
-              low-end models such as Tecno and Infinix), and a load test at your volume.</p>
+            <p class="pre">Before going live: an independent security review, more phones (including Tecno and
+              Infinix), and a load test at your volume.</p>
           </article>
           <article class="limits">
             <h3 class="status-head"><span class="badge limit">Not shown yet</span></h3>
             <ul>
-              <li>No provider's customers or real traffic yet; the rules' starting values are not yet measured on them</li>
-              <li>No independent security review yet</li>
-              <li>Only Samsung devices have been tested; other makers and low-end phones have not</li>
-              <li>It cannot stop a customer who is talked into approving a payment themselves; it warns them, holds and limits such payments, and gives them a fast freeze</li>
+              <li>Use with a provider's customers and real traffic; the rules' starting values are not yet tuned on them</li>
+              <li>An independent security review</li>
+              <li>Phones from makers other than Samsung, and low-end phones</li>
             </ul>
+            <p class="pre">By design, it cannot stop a customer who is talked into approving a payment themselves.
+              It warns them, holds and limits such payments, and gives them a fast freeze.</p>
           </article>
         </div>
       </div>
