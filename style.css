@@ -209,11 +209,12 @@ footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted)
 .built li::before { content: "\2713"; color: var(--accent); }
 .status-next { margin-top: 18px; }
 .status-next article { border-radius: var(--radius); padding: 4px 24px 18px; border: 1px solid var(--line); }
-.status-next ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+.next-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 28px; }
+.golive { margin-top: 10px; padding-top: 16px; border-top: 1px solid var(--line); }
+.golive ul { display: flex; flex-wrap: wrap; gap: 4px 28px; }
 .status-next .status-head { margin-top: 20px; }
 .next { background: var(--card); border-top: 4px solid var(--gold) !important; }
 .next li::before { content: "\2192"; color: var(--gold); }
-.next .pre { margin: 14px 0 0; font-size: 15.5px; font-weight: 600; color: var(--ink); }
 .built article.tested { background: transparent; border-style: dashed; border-top: 4px solid var(--muted); }
 .built .tested li::before { content: "\2022"; color: var(--muted); left: 6px; }
 .cta-box .honest a { color: #fff; }
@@ -225,7 +226,8 @@ footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted)
   .built { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 720px) {
-  .built, .status-next ul, .devbox ul { grid-template-columns: 1fr; }
+  .built, .next-groups, .devbox ul { grid-template-columns: 1fr; }
+  .golive ul { display: block; }
   section { padding: 60px 0; }
   .hero { padding: 48px 0 64px; }
   .features, .playbook li { grid-template-columns: 1fr; }
