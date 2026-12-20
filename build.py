@@ -21,7 +21,7 @@ here = pathlib.Path(__file__).resolve().parent
 
 def contact_block():
     if FORM_URL:
-        return f'<a class="button primary" href="{html.escape(FORM_URL)}">Request access</a>'
+        return f'<a class="button primary" href="{html.escape(FORM_URL)}">Request the readiness review</a>'
     if not CONTACT:
         sys.exit("build.py: set CONTACT or FORM_URL")
     # Reversed, then base64: not in the page in readable form, and no "@" or "mailto:" for a bot to find.
@@ -29,12 +29,12 @@ def contact_block():
     # Without JavaScript: the address spelled out, so a person can type it but a simple scraper does not match it.
     user, host = CONTACT.split("@")
     spelled = html.escape(f"{user} [at] {host.replace('.', ' [dot] ')}") + " (replace [at] with @ and [dot] with .)"
-    return (f'<button type="button" class="button primary reveal" data-c="{scrambled}">Show email address</button>'
+    return (f'<button type="button" class="button primary reveal" data-c="{scrambled}">Email to request the review</button>'
             f'<noscript><span class="noscript-contact">Email: {spelled}</span></noscript>'
             '<script>document.querySelectorAll("button.reveal").forEach(function (b) {'
             'b.addEventListener("click", function () {'
             'var a = atob(b.dataset.c).split("").reverse().join("");'
-            'var l = document.createElement("a"); l.href = "mail" + "to:" + a; l.textContent = a;'
+            'var l = document.createElement("a"); l.href = "mail" + "to:" + a + "?subject=Boundseal%20readiness%20review"; l.textContent = a;'
             'b.replaceWith(l); }); });</script>')
 
 

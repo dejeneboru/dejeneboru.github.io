@@ -15,7 +15,9 @@
   <meta property="og:image:alt" content="Boundseal: stop phone scammers from taking over your customers' accounts. A phone asks the customer to approve a 5,000 birr payment with their fingerprint.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0a3d32">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5d4b'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M12 16l3 3 5-6' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>document.documentElement.className = "js";</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -45,7 +47,7 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <a class="nav-cta" href="#contact">Get early access</a>
+      <a class="nav-cta" href="#contact">Request a review</a>
     </div>
   </header>
 
@@ -55,13 +57,15 @@
         <div>
           <p class="kicker">For banks, mobile money wallets and lenders</p>
           <h1>Stop phone scammers from taking over your customers' accounts.</h1>
+          <p class="product">An Android SDK for your existing app, plus a self-hosted Go and PostgreSQL service.</p>
           <p class="lead">Scammers call your customers, pretend to be you, and talk them out of their
             password, SMS code and PIN. Boundseal replaces those codes with an approval on the customer's own
             phone, so there is nothing left to hand over, and it answers the tricks scammers turn to next.</p>
           <p class="actions">
-            <a class="button primary" href="#contact">Try it with your team</a>
+            <a class="button primary" href="#contact">Request the readiness review</a>
             <a class="button ghost" href="#how">See how it works</a>
           </p>
+          <p class="proof"><strong>41</strong> scripted scam steps, played against it and rerunnable by your team</p>
           <ul class="ticks">
             <li>Inside your existing Android app</li>
             <li>Runs on your own servers</li>
@@ -112,107 +116,178 @@
         <h2>The scammer's playbook, and the answer to each move</h2>
         <p class="sub">Starting with the reported case, then the tricks scammers turn to when codes stop
           working.</p>
-        <ol class="playbook">
-          <li>
-            <div class="trick">
-              <h3>Read me the code</h3>
-              <p class="quote">"Your account must be linked to Fayda today or it will be blocked. Read me the code we just sent."</p>
-            </div>
-            <div class="answer">
-              <p>Once your old codes are switched off, there is nothing to read out. Approving needs the customer's own phone and fingerprint. The phone also tells Boundseal when it is in a call: during a call your call centre did not make, and in the 15 minutes after it ends, a first payment of 1,000 birr or more to a new payee is held for an hour. No telecom link is needed.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Pay into a rented account</h3>
-              <p class="quote">The money goes to accounts rented or bought in other people's names.</p>
-            </div>
-            <div class="answer">
-              <p>Once one victim names the receiving account, you flag it and no other customer can pay into it.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Share your screen so I can help</h3>
-              <p class="quote">"Install this app so our technician can fix it."</p>
-            </div>
-            <div class="answer">
-              <p>When the phone reports a shared screen, or a remote-control app during a call, the approval is refused. Outside a call, a first payment to a new payee with such an app active gets an extra check.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Approve this to finish the update</h3>
-              <p class="quote">The approval is really a login on the caller's computer.</p>
-            </div>
-            <div class="answer">
-              <p>Every login shows which device it opens on. One for another device is named on screen, and refused during a call you did not make.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Set up the app on this phone</h3>
-              <p class="quote">"To verify your account, install the app on the phone I am sending you."</p>
-            </div>
-            <div class="answer">
-              <p>Adding a phone is refused while either phone is in a call your call centre did not make. Otherwise the new phone waits a day, the customer's own phone can stop it, and payments of 5,000 birr or more from it are held during its first day.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Send a small amount first</h3>
-              <p class="quote">"Send 10 birr to check the account, then the rest."</p>
-            </div>
-            <div class="answer">
-              <p>A payee first paid in the last day is not trusted yet: the first payment of 10,000 birr or more to it still gets the extra check.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Press yes to stop the alerts</h3>
-              <p class="quote">Login prompts keep coming until the customer gives in.</p>
-            </div>
-            <div class="answer">
-              <p>More than five login prompts in an hour are refused.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Steal the phone, watch the PIN</h3>
-              <p class="quote">Someone watched the customer unlock the phone, then took it.</p>
-            </div>
-            <div class="answer">
-              <p>The PIN is not enough: only the owner's fingerprint can approve (or face unlock, on phones where Android rates it as secure as a fingerprint).</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>A fake window over the app</h3>
-              <p class="quote">Malware draws a harmless screen over the real one.</p>
-            </div>
-            <div class="answer">
-              <p>On Android 12 and later, other apps' windows are hidden on the approval screen, and a tap through one is refused.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>A cloned voice or a faked face</h3>
-              <p class="quote">A familiar voice on the phone; a fake face in a remote identity check.</p>
-            </div>
-            <div class="answer">
-              <p>A call your bank did not make holds payments to new payees. Your call centre registers its own calls, so the app can tell the customer "we have no record of this call; hang up and call us on the number in the app". Moving the account to a new phone while the old one works waits three days, or needs a branch visit.</p>
-            </div>
-          </li>
-          <li>
-            <div class="trick">
-              <h3>Use the USSD code instead</h3>
-              <p class="quote">"The app is down. Dial the code and I will walk you through it."</p>
-            </div>
-            <div class="answer">
-              <p>USSD has no fingerprint prompt, so Boundseal limits and slows instead. A customer with an enrolled phone cannot add a payee, raise a limit or take a fast loan on USSD. A feature-phone customer has a daily cap, a two-hour hold on a first payment to a new payee or a digital loan, and a block after a SIM swap your telecom reports. Boundseal needs no USSD gateway or telecom link; your USSD service calls it. You tune the starting values in test mode on your own traffic.</p>
-            </div>
-          </li>
-        </ol>
+        <div class="pb-group">
+          <h3 class="pb-title">Credential and code theft</h3>
+          <p class="pb-desc">Attacks that talk the customer into handing over a code or approving a fake prompt.</p>
+          <ol class="playbook">
+        
+            <li>
+              <div class="trick">
+                <h4>Read me the code</h4>
+                <p class="quote">"Your account must be linked to Fayda today or it will be blocked. Read me the code we just sent."</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Nothing to read out.</strong> Approving needs the customer's own phone and fingerprint, and a first payment to a new payee during or just after a call your call centre did not make is held.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>Once your old codes are switched off, there is nothing to read out. Approving needs the customer's own phone and fingerprint. The phone also tells Boundseal when it is in a call: during a call your call centre did not make, and in the 15 minutes after it ends, a first payment of 1,000 birr or more to a new payee is held for an hour. No telecom link is needed.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>Press yes to stop the alerts</h4>
+                <p class="quote">Login prompts keep coming until the customer gives in.</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Prompts are capped.</strong> More than five login prompts in an hour are refused.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>More than five login prompts in an hour are refused.</p>
+                </details>
+              </div>
+            </li>
+                  </ol>
+        </div>
+        <div class="pb-group">
+          <h3 class="pb-title">Device and channel hijacking</h3>
+          <p class="pb-desc">Attacks that take over the screen, the app or the channel, or move the account to the scammer's phone.</p>
+          <ol class="playbook">
+        
+            <li>
+              <div class="trick">
+                <h4>Share your screen so I can help</h4>
+                <p class="quote">"Install this app so our technician can fix it."</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Approval is refused.</strong> This applies while the screen is shared, or while a remote-control app is active during a call.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>When the phone reports a shared screen, or a remote-control app during a call, the approval is refused. Outside a call, a first payment to a new payee with such an app active gets an extra check.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>A fake window over the app</h4>
+                <p class="quote">Malware draws a harmless screen over the real one.</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Overlays are blocked.</strong> Other apps' windows are hidden on the approval screen, and a tap through one is refused.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>On Android 12 and later, other apps' windows are hidden on the approval screen, and a tap through one is refused.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>Set up the app on this phone</h4>
+                <p class="quote">"To verify your account, install the app on the phone I am sending you."</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>A waiting period.</strong> A new phone waits a day and the old phone can stop it. Setup is refused during a call you did not make.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>Adding a phone is refused while either phone is in a call your call centre did not make. Otherwise the new phone waits a day, the customer's own phone can stop it, and payments of 5,000 birr or more from it are held during its first day.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>Use the USSD code instead</h4>
+                <p class="quote">"The app is down. Dial the code and I will walk you through it."</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Limits and holds.</strong> USSD has no fingerprint prompt, so a customer with an enrolled phone cannot add payees, raise limits or take fast loans there.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>USSD has no fingerprint prompt, so Boundseal limits and slows instead. A customer with an enrolled phone cannot add a payee, raise a limit or take a fast loan on USSD. A feature-phone customer has a daily cap, a two-hour hold on a first payment to a new payee or a digital loan, and a block after a SIM swap your telecom reports. Boundseal needs no USSD gateway or telecom link; your USSD service calls it. You tune the starting values in test mode on your own traffic.</p>
+                </details>
+              </div>
+            </li>
+                  </ol>
+        </div>
+        <div class="pb-group">
+          <h3 class="pb-title">Social engineering and payments</h3>
+          <p class="pb-desc">Attacks that work even on a careful customer: rented accounts, small test payments, cloned voices and stolen phones.</p>
+          <ol class="playbook">
+        
+            <li>
+              <div class="trick">
+                <h4>Pay into a rented account</h4>
+                <p class="quote">The money goes to accounts rented or bought in other people's names.</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>One report blocks the account.</strong> Once a victim names the receiving account, you flag it and no other customer can pay into it.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>Once one victim names the receiving account, you flag it and no other customer can pay into it.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>Send a small amount first</h4>
+                <p class="quote">"Send 10 birr to check the account, then the rest."</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>New payees are not trusted yet.</strong> A payee first paid in the last day still gets the extra check on a large first payment.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>A payee first paid in the last day is not trusted yet: the first payment of 10,000 birr or more to it still gets the extra check.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>A cloned voice or a faked face</h4>
+                <p class="quote">A familiar voice on the phone; a fake face in a remote identity check.</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Unknown calls hold payments.</strong> A call your bank did not make holds payments to new payees, and the app tells the customer to hang up and call you.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>A call your bank did not make holds payments to new payees. Your call centre registers its own calls, so the app can tell the customer "we have no record of this call; hang up and call us on the number in the app". Moving the account to a new phone while the old one works waits three days, or needs a branch visit.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>Approve this to finish the update</h4>
+                <p class="quote">The approval is really a login on the caller's computer.</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>Every login names its device.</strong> A login for another device is refused during a call you did not make.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>Every login shows which device it opens on. One for another device is named on screen, and refused during a call you did not make.</p>
+                </details>
+              </div>
+            </li>
+        
+            <li>
+              <div class="trick">
+                <h4>Steal the phone, watch the PIN</h4>
+                <p class="quote">Someone watched the customer unlock the phone, then took it.</p>
+              </div>
+              <div class="answer">
+                <p class="short"><strong>The PIN is not enough.</strong> Only the owner's fingerprint can approve.</p>
+                <details>
+                  <summary>Read details</summary>
+                  <p>The PIN is not enough: only the owner's fingerprint can approve (or face unlock, on phones where Android rates it as secure as a fingerprint).</p>
+                </details>
+              </div>
+            </li>
+                  </ol>
+        </div>
         <p class="sub small">Banks already tell customers never to share their PIN or codes. It still happened
           658 times. Boundseal does not rely on the customer remembering the warning: when the phone is in a
           call or being controlled, the fingerprint prompt itself asks "Is someone telling you to approve
@@ -243,6 +318,45 @@
               works, it can stop the move.</p>
           </li>
         </ol>
+
+        <h3 class="arch-title">Where it sits</h3>
+        <figure class="arch" aria-label="Architecture: the customer's phone (your app, the Boundseal SDK and secure hardware) sends signed approvals to your servers (Boundseal Core and PostgreSQL), which work with your existing core banking and USSD service. Everything except the phone runs inside your trust boundary.">
+          <div class="arch-flow">
+            <div class="node phone-node">
+              <p class="node-tag">Customer's phone</p>
+              <ul>
+                <li>Your app</li>
+                <li>Boundseal SDK</li>
+                <li>Secure hardware: key and fingerprint</li>
+              </ul>
+            </div>
+            <div class="link"><span>Signed approval over HTTPS</span></div>
+            <div class="boundary">
+              <p class="boundary-tag">Your trust boundary: your servers</p>
+              <div class="boundary-nodes">
+                <div class="node core-node">
+                  <p class="node-tag">Boundseal</p>
+                  <ul>
+                    <li>Core (one Go service)</li>
+                    <li>PostgreSQL</li>
+                  </ul>
+                </div>
+                <div class="link small"><span>Your systems ask, Core answers</span></div>
+                <div class="node bank-node">
+                  <p class="node-tag">What you already run</p>
+                  <ul>
+                    <li>Core banking</li>
+                    <li>USSD service</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <ul class="arch-notes">
+            <li>Customer records stay on your servers.</li>
+            <li>No telecom integration: the phone reports its own calls and screen sharing.</li>
+          </ul>
+        </figure>
       </div>
     </section>
 
@@ -268,9 +382,9 @@
             <svg aria-hidden="true"><use href="#i-check"/></svg>
             <h3>Proof you can check</h3>
             <p>The reported scam, and the ways callers get customers to approve themselves, are played
-              against the system as 36 scripted attacker moves (27 for the app, 9 for USSD). Each is refused, held, sent to an extra check or stopped
-              from the customer's own phone. 5 more steps are ordinary requests that must still go through, to show the rules do not
-              over-block. Your team can rerun all of them.</p>
+              against the system as 41 scripted scam steps. 36 are attacker moves (27 for the app, 9 for USSD), and each is
+              refused, held, sent to an extra check or stopped from the customer's own phone. The other 5 are ordinary
+              requests that must still go through, to show the rules do not over-block. Your team can rerun all of them.</p>
           </article>
           <article>
             <svg aria-hidden="true"><use href="#i-file"/></svg>
@@ -307,7 +421,6 @@
             <ul>
               <li>Approved on the customer's own phone, with a fingerprint</li>
               <li>Tied to the exact amount and payee; expires in 5 minutes</li>
-              <li>Logins name the device they open on</li>
               <li>The key lives in the phone's secure hardware, and the phone is checked to be genuine and unmodified</li>
               <li>The approval screen is protected from screenshots and fake windows</li>
               <li>Your payee name check is shown and signed</li>
@@ -318,11 +431,9 @@
             <h4>New and replaced phones</h4>
             <ul>
               <li>An identity check, never an SMS code alone</li>
-              <li>A waiting period you set: a day by default, three days when the old phone still works</li>
-              <li>The old phone can stop the move while it waits</li>
+              <li>A waiting period you set, longer when the old phone still works</li>
               <li>Lower limits for the first three days, set in your rules</li>
               <li>A branch or agent check as a fallback</li>
-              <li>Refused during a call your call centre did not make, or while the screen is shared</li>
             </ul>
           </article>
           <article>
@@ -441,11 +552,12 @@
     <section id="contact" class="cta">
       <div class="wrap cta-box">
         <p class="eyebrow">Early access</p>
-        <h2>Be the first to try it</h2>
-        <p>We're looking for the first banks, wallets and lenders to pilot with, starting in Ethiopia. We help
-          with the integration, run the scam tests against your test system, and agree the test plan and how
-          to measure success with you.</p>
+        <h2>Start with a readiness review</h2>
+        <p>The first step is low risk: we go through your login, recovery and approval with your team and give
+          you a written report of where a caller can still get in. We are looking for the first banks, wallets
+          and lenders to pilot with, starting in Ethiopia.</p>
         <p class="contact">{{CONTACT}}</p>
+        <p class="about">Boundseal is built by Dejene Boru.</p>
         <p class="honest">Ready for a pilot. When a customer is talked into approving a payment themselves,
           Boundseal warns them, holds and limits the payment, and gives them a fast freeze.
           <a href="#status">What is built and what comes next</a>.</p>
